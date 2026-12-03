@@ -1,0 +1,7 @@
+feature,importance
+night_flow_liters,0.22810038888140652
+daily_usage_liters,0.2249145958146114
+repair_delay_days,0.20384777031064774
+leakage_signals,0.17016694842031313
+pipe_age_years,0.09174259294132996
+pressure_bar,0.08122770363169127

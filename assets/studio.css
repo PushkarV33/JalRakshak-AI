@@ -1,0 +1,20 @@
+/* A quiet editorial design, with native Streamlit controls. */
+:root { --ink:#252c29; --muted:#66706a; --line:#dedfd6; --paper:#f8f7f3; }
+.block-container { max-width: 1320px; padding-top: 2.5rem; padding-bottom: 3rem; }
+h1,h2,h3 { letter-spacing:-.035em; color:var(--ink); }
+h1 { font-family: Georgia, 'Times New Roman', serif; font-size:clamp(2rem,4vw,3.4rem)!important; font-weight:400!important; line-height:1.1!important; }
+h2,h3 { font-weight:550!important; }
+[data-testid="stSidebar"] { border-right:1px solid var(--line); }
+.brand { font-family:Georgia,serif; font-size:1.85rem; letter-spacing:-.07em; line-height:1.05; color:#263c32; margin-top:.5rem; }
+.brand small { color:#346b5c; font-size:.55em; letter-spacing:.02em; }
+.eyebrow { font-size:.68rem; font-weight:650; letter-spacing:.16em; text-transform:uppercase; color:#66706a; margin-bottom:.5rem; }
+.lede { font-size:1rem; color:#66706a; max-width:740px; line-height:1.6; margin-bottom:1.4rem; }
+[data-testid="stMetric"] { border-top:2px solid #346b5c; padding:1rem .1rem .7rem; }
+[data-testid="stMetricValue"] { font-family:Georgia,serif; font-weight:400; font-size:2.3rem; letter-spacing:-.05em; }
+[data-testid="stMetricLabel"] { color:#66706a; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius:4px; }
+[data-testid="stSidebar"] [role="radiogroup"] label { padding:.36rem .2rem; }
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) { font-weight:650; }
+.stButton button,.stDownloadButton button { border-radius:4px; font-weight:550; min-height:2.65rem; }
+hr { border-color:var(--line)!important; }
+@media(max-width:768px) { .block-container{padding-left:1rem;padding-right:1rem;} }

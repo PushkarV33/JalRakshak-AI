@@ -1,0 +1,131 @@
+
+============================================================
+                 JALRAKSHAK AI
+             MODEL EVALUATION REPORT
+============================================================
+
+Training Date: 2026-12-02 16:32:19
+
+PROJECT INFORMATION
+------------------------------------------------------------
+Project: AI-Assisted Water Waste Risk Screening
+
+Classification Algorithm: Random Forest
+
+Anomaly Detection Algorithm: Isolation Forest
+
+Anomaly Model Trained: True
+
+Dataset Type: Synthetic demonstration dataset
+
+Dataset Location: C:\Users\hp\OneDrive\Documents\JalRakshak_AI_Project\data\demo_water_risk_dataset.csv
+
+
+DATASET INFORMATION
+------------------------------------------------------------
+Total Cleaned Records: 959
+
+Training Records: 767
+
+Testing Records: 192
+
+Number of Features: 6
+
+Target Variable: high_water_waste_risk
+
+Classes:
+0 - Lower Review Priority
+1 - Higher Review Priority
+
+
+MODEL PERFORMANCE
+------------------------------------------------------------
+Accuracy:  0.8802
+
+Precision: 0.8395
+
+Recall:    0.8718
+
+F1 Score:  0.8553
+
+ROC-AUC:   0.9581
+
+
+CROSS-VALIDATION
+------------------------------------------------------------
+Mean CV F1 Score: 0.8933
+
+Standard Deviation: 0.0247
+
+
+CONFUSION MATRIX
+------------------------------------------------------------
+[[101  13]
+ [ 10  68]]
+
+True Negatives:  101
+
+False Positives: 13
+
+False Negatives: 10
+
+True Positives:  68
+
+
+CLASSIFICATION REPORT
+------------------------------------------------------------
+                        precision    recall  f1-score   support
+
+ Lower Review Priority       0.91      0.89      0.90       114
+Higher Review Priority       0.84      0.87      0.86        78
+
+              accuracy                           0.88       192
+             macro avg       0.87      0.88      0.88       192
+          weighted avg       0.88      0.88      0.88       192
+
+
+
+FEATURE IMPORTANCE
+------------------------------------------------------------
+           feature  importance
+ night_flow_liters    0.228100
+daily_usage_liters    0.224915
+ repair_delay_days    0.203848
+   leakage_signals    0.170167
+    pipe_age_years    0.091743
+      pressure_bar    0.081228
+
+
+SAVED MODEL
+------------------------------------------------------------
+Random Forest: C:\Users\hp\OneDrive\Documents\JalRakshak_AI_Project\models\water_risk_model.joblib
+
+Isolation Forest Generated: True
+
+
+LIMITATIONS
+------------------------------------------------------------
+1. The demonstration dataset is synthetic.
+
+2. Evaluation metrics represent synthetic holdout
+   performance, not real-world accuracy.
+
+3. Model predictions do not confirm actual leakage.
+
+4. Feature importance does not establish causation.
+
+5. Anomaly detection identifies unusual patterns,
+   not confirmed water-loss incidents.
+
+6. Human verification is required before action.
+
+
+CONCLUSION
+------------------------------------------------------------
+The Random Forest classifier was trained and evaluated
+using a stratified train-test split.
+
+The resulting trained classifier can be integrated
+with the JalRakshak AI Streamlit application.
+
+============================================================

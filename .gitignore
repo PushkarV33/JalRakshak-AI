@@ -1,0 +1,71 @@
+.streamlit/secrets.toml
+.env
+.env.*
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+test_reports/
+*.key
+*.pem
+credentials.json
+*.log
+sample_water_risk_report.pdf
+JalRakshak_Report_*.pdf
+
+# Private credentials
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+test_reports/
+
+# Development tools
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Generated reports and private exports
+sample_water_risk_report.pdf
+JalRakshak_Report_*.pdf
+cloud_assessments.csv
+cloud_anomalies.csv
+jalrakshak_chat_history.json
+
+# Local backups
+backup/
+backups/
+JalRakshak_Backup_*/
+*.zip
+
+# Diagnostic scripts
+check_gemini.py
+check_supabase.py
+test_report.py
